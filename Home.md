@@ -44,13 +44,6 @@ cursor: pointer;
 <h1>PAGE PROFESIONAL
 </div>
 
-<div class="menu">
-<center>
-<button>MENU
-<button> SOBRE LA WEB
-<button>INICIO
-<button>CONTACTO
-</div>
 
 <div class="container">
 <p>Hola a todos y bienvenidos a esta pagina web creada con los lenguajes de programacion.
@@ -100,10 +93,3 @@ cursor: pointer;
 <p>en php echo "Hola mundo";
 
 <p>y otros mas Nos vemos en otra pagina
-
-<p>si quieres volver arriba dale a ese boton
-
-<p><input type="submit" value="Volver Arriba">
-</div>
-
-</form>
